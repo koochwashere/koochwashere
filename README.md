@@ -7,3 +7,4 @@
 ## pronouns are she/they
 # 🇰🇿
 ## i really like south park phighting and enfosi but i'm currently hyperfixated on msm
+![header](./ghazt-life-formula-2023.gif)
