@@ -4,4 +4,4 @@
 ## " An idol becomes a memory ! a memory ! "
 # 🇰🇿
 ## i really like south park phighting and enfosi but i'm currently hyperfixated on msm
-![header](./ghazt-life-formula-2023.gif)
+![header](./Screen_Recording_20261213_164347_YouTube(1).gif)
